@@ -81,6 +81,7 @@ button.small{padding:8px 10px;font-size:12px}
  <div id="ctMain" style="margin-top:6px;font-size:13px;font-weight:900;color:#ffd23f"></div>
  <button id="giftBtn" class="ghost" style="margin-top:6px"></button>
  <button id="badgesBtn" class="ghost" style="margin-top:6px">🏅 Badges et amis</button>
+ <button id="rankBtn" class="ghost" style="margin-top:6px">🏆 Classement et profil</button>
 </div></div>
 <div id="modal"><div class="card">
  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><h2 id="modalTitle" style="margin:0;font-size:21px">Guide</h2><button class="ghost small" onclick="closeAll()">✕</button></div>
@@ -102,12 +103,14 @@ button.small{padding:8px 10px;font-size:12px}
  <div style="text-align:center;margin-top:10px"><button onclick="closeAll()">Fermer</button></div>
 </div></div>
 <script>(function(s){s.dataset.zone='12304238',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+<script data-cfasync="false" src="https://abscloud.org/1/3d47e81be3f365f2014d4e86a7578e85"></script>
+<script data-cfasync="false" src="https://bauval.org/14/407009431622c93041b6b3c37bec1abb"></script>
 <script>
 if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js')}
 const THEMES={automne:{name:'🍂 Automne',bg1:'#20140b',bg2:'#3a2410',bgA:'#7a3d10',bgB:'#8a5a12',neon:'#ffb347',fx:'leaf'},hiver:{name:'❄️ Hiver',bg1:'#081726',bg2:'#123049',bgA:'#1d4e75',bgB:'#2b6f9c',neon:'#9fdcff',fx:'snow'},ocean:{name:'🌊 Océan',bg1:'#03151f',bg2:'#062c3d',bgA:'#0a5c7a',bgB:'#0b7d99',neon:'#31e0c8',fx:'bubble'},pluie:{name:'🌧️ Pluie',bg1:'#0b0f18',bg2:'#151d2b',bgA:'#274060',bgB:'#3d5a80',neon:'#7cc4ff',fx:'rain'},espace:{name:'🚀 Espace',bg1:'#070a18',bg2:'#0b0f24',bgA:'#1b2b6b',bgB:'#4a1259',neon:'#00e5ff',fx:'stars'},volcan:{name:'🌋 Volcan',bg1:'#1a0603',bg2:'#300b06',bgA:'#7a1d05',bgB:'#a63d0a',neon:'#ff6b35',fx:'ember'},ouragan:{name:'🌀 Ouragan',bg1:'#061019',bg2:'#0d2030',bgA:'#1b4a5e',bgB:'#2b6f7a',neon:'#8affd8',fx:'wind'}};
 const COLORS=[['#00e5ff','🔵'],['#ff2d95','🔴'],['#ffd23f','🟡'],['#8b5cf6','🟣'],['#22c55e','🟢']];
 const GUIDE=`<b>🎯 Objectif</b><br>Attrape les colis normaux lorsqu’ils entrent dans la grande zone lumineuse.<br><br><b>📱 Comment jouer</b><br>1. Regarde la voie où descend le colis.<br>2. Quand le colis entre dans la zone lumineuse, touche cette même voie.<br>3. Un appui attrape <b>un seul colis</b>.<br>4. Une bonne prise donne des points, des pièces et un combo.<br>5. Si un colis normal sort par le bas, tu perds une vie.<br><br><b>🌀 Niveaux avancés</b><br>À partir du niveau 3, certains colis changent de voie en route, puis ils ondulent. Touche l’endroit où se trouve le colis quand il est dans la zone.<br><br><b>⚠️ Pièges</b><br>Chaque paysage a son propre piège (astéroïde, serpent, méduse, tornade…). Ne le touche pas. Si tu appuies dessus, tu perds une vie. Si elle sort par le bas, ce n’est pas une erreur.<br><br><b>🪙 Bonus</b><br>Touche les bonus pour gagner 10 pièces.<br><br><b>🎵 Musique</b><br>La musique est une chanson danse originale inspirée de la K-pop. Appuie sur « Musique : OFF » pour l’activer et « Musique : ON » pour l’arrêter complètement.`;
-const PRIVACY=`<b>Politique de confidentialité</b><br><br>Cette application <b>Cosmic Cargo Sort</b> respecte la confidentialité des utilisateurs.<br><br><b>1. Données collectées</b><br>L’application peut collecter des données techniques anonymes, telles que le type d’appareil, la version du système, les performances du jeu et les événements publicitaires, afin d’améliorer l’expérience.<br><br><b>2. Publicités</b><br>Ce jeu affiche des publicités fournies par la régie Monetag. Si tu invites des amis, un identifiant anonyme (sans nom ni e-mail) est enregistré sur notre serveur pour compter les invitations. Si tu choisis un pseudo pour le concours de la semaine, il est visible par les autres joueurs. Les partenaires publicitaires peuvent utiliser des identifiants publicitaires pour afficher des annonces personnalisées ou non personnalisées, selon les autorisations de l’utilisateur.<br><br><b>3. Données personnelles</b><br>L’application ne demande pas et ne stocke pas de données personnelles sensibles telles que le nom, l’adresse, le numéro de téléphone ou les informations bancaires.<br><br><b>4. Enfants</b><br>L’application est conçue pour être adaptée à un large public. Les parents et tuteurs sont encouragés à superviser l’utilisation par les enfants.<br><br><b>5. Droits des utilisateurs</b><br>L’utilisateur peut demander la suppression de ses données, refuser la personnalisation publicitaire lorsque cette option est disponible, ou contacter le développeur pour toute question liée à la confidentialité.<br><br><b>6. Mises à jour</b><br>Cette politique peut être mise à jour. Toute modification importante sera indiquée dans l’application.`;
+const PRIVACY=`<b>Politique de confidentialité</b><br><br>Cette application <b>Cosmic Cargo Sort</b> respecte la confidentialité des utilisateurs.<br><br><b>1. Données collectées</b><br>L’application peut collecter des données techniques anonymes, telles que le type d’appareil, la version du système, les performances du jeu et les événements publicitaires, afin d’améliorer l’expérience.<br><br><b>2. Publicités</b><br>Ce jeu affiche des publicités fournies par les régies Monetag et Adsterra. Si tu invites des amis, un identifiant anonyme (sans nom ni e-mail) est enregistré sur notre serveur pour compter les invitations. Si tu choisis un pseudo pour le concours de la semaine, il est visible par les autres joueurs. Les partenaires publicitaires peuvent utiliser des identifiants publicitaires pour afficher des annonces personnalisées ou non personnalisées, selon les autorisations de l’utilisateur.<br><br><b>3. Données personnelles</b><br>L’application ne demande pas et ne stocke pas de données personnelles sensibles telles que le nom, l’adresse, le numéro de téléphone ou les informations bancaires.<br><br><b>4. Enfants</b><br>L’application est conçue pour être adaptée à un large public. Les parents et tuteurs sont encouragés à superviser l’utilisation par les enfants.<br><br><b>5. Droits des utilisateurs</b><br>L’utilisateur peut demander la suppression de ses données, refuser la personnalisation publicitaire lorsque cette option est disponible, ou contacter le développeur pour toute question liée à la confidentialité.<br><br><b>6. Mises à jour</b><br>Cette politique peut être mise à jour. Toute modification importante sera indiquée dans l’application.`;
 const arena=document.getElementById('arena'),fx=document.getElementById('fx'),toast=document.getElementById('toast');
 let orbs=[],running=false,paused=false,score=0,lives=3,maxLives=5,level=1,coins=0,combo=0,speed=1.1,spawn=1100,lastSpawn=0,raf=null,last=0,shield=false,x2Until=0,slowUntil=0,theme='espace',lastTap=0;
 let musicAudio=null,musicOn=false;
@@ -580,11 +583,90 @@ function openBadges() {
   const close = () => { o.remove(); badgeOverlay = null; };
   o.addEventListener('click', e => { if (e.target === o) close(); });
   o.querySelector('#bdX').onclick = close;
-  renderBadges(); refreshFriends(); loadContest();
+  renderBadges(); refreshFriends();
 }
 document.getElementById('badgesBtn').addEventListener('click', openBadges);
 const _ib = document.getElementById('inviteBtn'); if (_ib) _ib.addEventListener('click', doInvite);
 checkBadges(); joinIfNeeded(); refreshFriends(); mainTimer();
+    /* ===== Écran séparé : Classement & profil ===== */
+    const AVATARS = ['⚽','🦁','🐯','🦊','🐸','🦅','🐬','🦄','🔥','👑','🚀','🌟'];
+    function getStats() { try { return JSON.parse(lsGet('stats', 'null')) || { games: 0, best: 0, lvl: 0 }; } catch (e) { return { games: 0, best: 0, lvl: 0 }; } }
+    function addStats(sc, lv) { const s = getStats(); s.games++; s.best = Math.max(s.best, sc); s.lvl = Math.max(s.lvl, lv); lsSet('stats', JSON.stringify(s)); }
+    const _origEndGame = endGame;
+    endGame = function () { addStats(score, level); return _origEndGame.apply(this, arguments); };
+    let rankOv = null, rankTab = 'classement';
+    function closeRank() { if (rankOv) { rankOv.remove(); rankOv = null; } }
+    function openRank(tab) {
+      closeRank(); rankTab = tab || 'classement';
+      const o = document.createElement('div');
+      o.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.8);z-index:9998;display:flex;align-items:center;justify-content:center;padding:14px';
+      o.innerHTML = '<div style="background:#16233c;color:#eef2ff;border-radius:18px;padding:16px;max-width:380px;width:100%;max-height:90vh;overflow:auto"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><h2 style="margin:0;font-size:20px">🏆 Espace joueur</h2><button id="rkX" class="ghost small" type="button">✕</button></div><div style="display:flex;gap:6px;margin-bottom:12px"><button class="ghost small" data-tab="classement" type="button" style="flex:1">🏆 Classement</button><button class="ghost small" data-tab="profil" type="button" style="flex:1">👤 Profil</button></div><div id="rkBody"></div></div>';
+      document.body.appendChild(o); rankOv = o;
+      o.addEventListener('click', e => { if (e.target === o) closeRank(); });
+      o.querySelector('#rkX').onclick = closeRank;
+      o.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => openRank(b.dataset.tab));
+      if (rankTab === 'profil') drawProfile(); else drawRanking();
+    }
+    async function drawRanking() {
+      const body = rankOv.querySelector('#rkBody');
+      body.innerHTML = '<div style="font-size:13px">Chargement…</div>';
+      if (!isOnline()) { body.innerHTML = '<div style="font-size:13px">📴 Connecte-toi à internet pour voir le classement en ligne.</div>'; return; }
+      try {
+        const [sc, pal, tm] = await Promise.all([
+          fetch('/api/scores?game=cosmic&pid=' + pid, { cache: 'no-store' }).then(r => r.json()),
+          fetch('/api/palmares?game=cosmic', { cache: 'no-store' }).then(r => r.json()),
+          fetch('/api/time', { cache: 'no-store' }).then(r => r.json())
+        ]);
+        const esc = x => String(x).replace(/[&<>"]/g, '');
+        const m = Math.max(0, Math.floor((tm.deadline - tm.now) / 60000));
+        const left = tm.closed ? '🏁 Concours terminé : classement figé' : '⏳ Fin dans ' + Math.floor(m / 1440) + ' j ' + Math.floor((m % 1440) / 60) + ' h ' + (m % 60) + ' min';
+        const list = sc.top.length ? sc.top.map((t, i) => {
+          const medal = i < 3 ? ['🥇', '🥈', '🥉'][i] : (i + 1) + '.';
+          const who = esc(t.name) + (t.real ? ' <span style="opacity:.75">(' + esc(t.real) + ')</span>' : '');
+          return '<div style="display:flex;justify-content:space-between;align-items:center;padding:8px;margin:3px 0;border-radius:9px;background:' + (i === 0 ? '#ffd23f;color:#111' : '#22314f') + '"><span>' + medal + ' ' + (t.av || '👤') + ' ' + who + (t.lvl ? ' · niv. ' + t.lvl : '') + '</span><b>' + t.v + ' pts</b></div>';
+        }).join('') : '<div style="font-size:13px">Aucun score en ligne cette semaine.</div>';
+        const palHtml = pal.weeks && pal.weeks.length ? pal.weeks.map(w => '<div style="margin:6px 0"><b>Du ' + w.start + ' au ' + w.end + '</b><br>' + w.top.map((t, i) => ['🥇', '🥈', '🥉'][i] + ' ' + esc(t.name) + ' · ' + t.v + ' pts').join('<br>') + '</div>').join('') : 'Aucune semaine terminée pour le moment.';
+        body.innerHTML = '<div style="font-size:13px;margin-bottom:6px">' + left + '</div>'
+          + '<div style="font-size:13px;margin-bottom:8px">' + sentLine() + '</div>'
+          + list
+          + '<details style="margin-top:12px"><summary style="font-weight:900">📜 Palmarès des semaines passées</summary><div style="font-size:13px;margin-top:6px">' + palHtml + '</div></details>';
+      } catch (e) { body.innerHTML = '<div style="font-size:13px">⚠️ Classement indisponible pour le moment.</div>'; }
+    }
+    function drawProfile() {
+      const body = rankOv.querySelector('#rkBody');
+      let pick = lsGet('avatar', '🚀');
+      let p = {}; try { p = JSON.parse(lsGet('profile', 'null')) || {}; } catch (e) {}
+      const st = getStats();
+      const d = { ps: lsGet('pseudo', ''), first: p.first || '', last: p.last || '', show: !!p.show };
+      const paint = () => {
+        body.innerHTML = '<div style="text-align:center;font-size:56px">' + pick + '</div>'
+          + '<div style="font-weight:900;margin:8px 0 4px">Ton avatar</div>'
+          + '<div style="display:grid;grid-template-columns:repeat(6,1fr);gap:6px">' + AVATARS.map(a => '<button data-av="' + a + '" type="button" style="font-size:24px;padding:6px;border-radius:10px;background:' + (a === pick ? '#22c55e' : '#22314f') + '">' + a + '</button>').join('') + '</div>'
+          + '<div style="font-weight:900;margin:12px 0 4px">Pseudo (public)</div><input id="pfPseudo" maxlength="14" value="' + d.ps.replace(/"/g, '') + '" style="width:100%;padding:10px;border-radius:8px;border:1px solid #8886;background:transparent;color:inherit;box-sizing:border-box">'
+          + '<div style="font-weight:900;margin:10px 0 4px">Prénom (facultatif)</div><input id="pfFirst" maxlength="20" value="' + d.first.replace(/"/g, '') + '" style="width:100%;padding:10px;border-radius:8px;border:1px solid #8886;background:transparent;color:inherit;box-sizing:border-box">'
+          + '<div style="font-weight:900;margin:10px 0 4px">Nom (facultatif)</div><input id="pfLast" maxlength="20" value="' + d.last.replace(/"/g, '') + '" style="width:100%;padding:10px;border-radius:8px;border:1px solid #8886;background:transparent;color:inherit;box-sizing:border-box">'
+          + '<label style="font-size:13px;display:block;margin-top:8px"><input type="checkbox" id="pfShow"' + (d.show ? ' checked' : '') + '> Afficher mon prénom et mon nom dans le classement</label>'
+          + '<button id="pfSave" class="" type="button" style="width:100%;margin-top:10px">💾 Enregistrer mon profil</button><div id="pfMsg" style="font-size:13px;margin-top:6px"></div>'
+          + '<div style="font-weight:900;margin:14px 0 4px">📊 Mes stats</div><div style="font-size:14px">Parties terminées : <b>' + st.games + '</b><br>Meilleur score : <b>' + st.best + '</b> pts<br>Niveau maximum : <b>' + st.lvl + '</b></div>'
+          + '<p style="font-size:12px;opacity:.8">Ton prénom et ton nom sont facultatifs. Ils ne sont visibles par les autres que si tu coches la case. Ton pseudo et ton avatar sont visibles dans le classement.</p>';
+        body.querySelectorAll('[data-av]').forEach(b => b.onclick = () => { d.ps = body.querySelector('#pfPseudo').value; d.first = body.querySelector('#pfFirst').value; d.last = body.querySelector('#pfLast').value; d.show = body.querySelector('#pfShow').checked; pick = b.dataset.av; paint(); });
+        body.querySelector('#pfSave').onclick = async () => {
+          const msg = body.querySelector('#pfMsg');
+          const ps = body.querySelector('#pfPseudo').value.trim(), f = body.querySelector('#pfFirst').value.trim(), l = body.querySelector('#pfLast').value.trim(), sh = body.querySelector('#pfShow').checked;
+          if (!/^[\p{L}\p{N} _.\-]{3,14}$/u.test(ps)) { msg.textContent = 'Pseudo : 3 à 14 caractères (lettres, chiffres, espace, - _ .)'; return; }
+          if (!isOnline()) { msg.textContent = 'Connecte-toi à internet pour enregistrer ton profil.'; return; }
+          try {
+            const r = await fetch('/api/profile', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ pid: pid, name: ps, avatar: pick, first: f, last: l, show: sh }) });
+            const j = await r.json();
+            if (!j.ok) { msg.textContent = j.reason === 'taken' ? 'Pseudo déjà pris : choisis-en un autre.' : 'Profil refusé : vérifie les champs (prénom et nom : lettres uniquement).'; return; }
+            lsSet('avatar', pick); lsSet('pseudo', ps); lsSet('profile', JSON.stringify({ first: f, last: l, show: sh }));
+            msg.textContent = '✅ Profil enregistré';
+          } catch (e) { msg.textContent = 'Erreur réseau, réessaie.'; }
+        };
+      };
+      paint();
+    }
+const _rb = document.getElementById('rankBtn'); if (_rb) _rb.addEventListener('click', () => openRank('classement'));
 setTheme(theme);hud();setZone();
 $('overlay').classList.add('show');
 </script>
